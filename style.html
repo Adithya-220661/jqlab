@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>jQuery Style</title>
+
+<style>
+.highlight{
+background:yellow;
+font-size:20px;
+}
+</style>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(document).ready(function(){
+
+$("#btn1").click(function(){
+$("p").css("color","red");
+});
+
+$("#btn2").click(function(){
+$("p").addClass("highlight");
+});
+
+$("#btn3").click(function(){
+$("p").removeClass("highlight");
+});
+
+$("#btn4").click(function(){
+$("p").toggleClass("highlight");
+});
+
+});
+</script>
+</head>
+<body>
+<p>This is paragraph</p>
+<button id="btn1">Change Color</button>
+<button id="btn2">Add Class</button>
+<button id="btn3">Remove Class</button>
+<button id="btn4">Toggle Class</button>
+</body>
+</html>

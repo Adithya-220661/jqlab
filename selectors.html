@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>jQuery Selectors Demo</title>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(document).ready(function(){
+
+$("h1").css("color","blue");
+$("#para1").css("background","yellow").fadeOut(5000);
+$(".highlight").css("color","red").fadeIn(5000);
+$("h2, h3").css("color","green").fadeOut(5000);
+$("div p").css("border","2px solid red").fadeIn(5000);
+$("div > h3").css("background","lightblue").fadeOut(5000);
+$("h2 + p").css("font-weight","bold").fadeToggle(5000);
+$("h1 ~ p").css("font-style","italic").fadeTo(5000);
+
+
+$("p:first").css("background","pink");
+$("p:last").css("background","lightgreen");
+$("p:eq(2)").css("font-size","20px");
+$("p:even").css("color","purple");
+$("p:odd").css("color","orange");
+$("p:not(.highlight)").css("border","1px dashed black");
+
+
+$("[type]").css("border","2px solid blue");
+$("[type=text]").css("background","lightyellow");
+$("[type^=p]").css("color","red");
+$("[type$=rd]").css("background","lightgray");
+$("[type*=wor]").css("font-weight","bold");
+
+});
+</script>
+
+</head>
+
+<body>
+
+<h1>Main Heading</h1>
+
+<p id="para1">Paragraph 1</p>
+<p class="highlight">Paragraph 2</p>
+<p>Paragraph 3</p>
+<p>Paragraph 4</p>
+<p class="highlight">Paragraph 5</p>
+
+<h2>Sub Heading</h2>
+<p>Paragraph after h2</p>
+
+<div>
+<h3>Direct Child Heading</h3>
+<p>Paragraph inside div</p>
+
+<section>
+<p>Nested paragraph</p>
+</section>
+</div>
+
+</body>
+</html>

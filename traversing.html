@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>jQuery Traversing</title>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(document).ready(function(){
+
+$("#btn1").click(function(){
+$("span").parent().css("border","2px solid red");
+});
+
+$("#btn2").click(function(){
+$("div").children().css("color","blue");
+});
+
+$("#btn3").click(function(){
+$("h2").siblings().css("background","yellow");
+});
+
+$("#btn4").click(function(){
+$("h2").next().css("font-size","20px");
+});
+
+});
+</script>
+</head>
+<body>
+<div>
+<h2>Heading</h2>
+<p>Paragraph</p>
+<span>Span text</span>
+</div>
+<br>
+<button id="btn1">Parent</button>
+<button id="btn2">Children</button>
+<button id="btn3">Siblings</button>
+<button id="btn4">Next</button>
+</body>
+</html>

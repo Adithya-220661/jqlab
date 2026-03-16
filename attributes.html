@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>jQuery Attributes</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+$("#btn1").click(function(){
+$("#img1").attr("src","https://via.placeholder.com/150");
+});
+
+$("#btn2").click(function(){
+$("#img1").removeAttr("src");
+});
+
+$("#btn3").click(function(){
+$("#check1").prop("checked",true);
+});
+
+$("#btn4").click(function(){
+alert($("#name").val());
+});
+
+});
+</script>
+</head>
+<body>
+<img id="img1" width="150"><br><br>
+<button id="btn1">Change Image</button>
+<button id="btn2">Remove Image</button>
+<br><br>
+<input type="checkbox" id="check1"> Accept Terms
+<br><br>
+<input type="text" id="name" placeholder="Enter name">
+<button id="btn4">Get Value</button>
+</body>
+</html>
